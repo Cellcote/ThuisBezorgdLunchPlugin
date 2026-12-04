@@ -72,3 +72,7 @@ Without the secrets, the release has only the unsigned Firefox zip.
 named after the account that created it and the process resources reference it. After cloning, run `uip solution resources refresh` in
 `backend/LunchOrders` (signed in with `uip login`) to recreate them from the projects'
 `bindings_v2.json` before packing.
+
+## License
+
+[MIT](LICENSE)
