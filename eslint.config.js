@@ -2,7 +2,7 @@ import js from "@eslint/js";
 import globals from "globals";
 
 export default [
-  { ignores: ["dist/", "node_modules/", "web-ext-artifacts/", "backend/"] },
+  { ignores: ["dist/", "node_modules/", "web-ext-artifacts/", "backend/", "wrapped/"] },
   js.configs.recommended,
   {
     files: ["content.js", "background.js"],

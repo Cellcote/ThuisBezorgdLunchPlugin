@@ -1,0 +1,8 @@
+{
+  "clientId": "e8e8a8e7-8473-4d4f-98a9-a2e44aae1777",
+  "scope": "DataFabric.Schema.Read DataFabric.Data.Read",
+  "orgName": "pmengineering",
+  "tenantName": "Europe",
+  "baseUrl": "https://api.uipath.com",
+  "redirectUri": "http://localhost:5173"
+}

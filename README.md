@@ -73,6 +73,27 @@ named after the account that created it and the process resources reference it. 
 `backend/LunchOrders` (signed in with `uip login`) to recreate them from the projects'
 `bindings_v2.json` before packing.
 
+## Lunch Wrapped
+
+`wrapped/` is a UiPath Coded Web App (Vite + React + `@uipath/uipath-typescript`): a
+Spotify-Wrapped-style story per colleague, built from the `LunchOrder` Data Fabric entity.
+It shows frequency, consistency, an estimated healthy-ness score, group behaviour, a
+"lunch animal" and the office totals for the year.
+
+```sh
+cd wrapped
+npm ci
+npm run dev         # http://localhost:5173, sign in with UiPath
+```
+
+- `http://localhost:5173/?demo` runs on made-up data without signing in.
+- `?user=<name>&year=<yyyy>` opens someone's Wrapped directly.
+- OAuth config lives in `wrapped/uipath.json` (External App "Thuisbezorgd Wrapped", scopes
+  `DataFabric.Schema.Read DataFabric.Data.Read`). Viewers need read access to the
+  `LunchOrder` entity in Data Fabric.
+- Healthy-ness is estimated per restaurant type in `wrapped/src/lib/restaurants.ts`; the
+  backend does not store what was ordered. Animal rules are in `src/lib/analytics.ts`.
+
 ## License
 
 [MIT](LICENSE)
